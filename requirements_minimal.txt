@@ -1,0 +1,14 @@
+# Minimal web + image stack (no strict pins)
+fastapi
+uvicorn[standard]
+pydantic
+requests
+python-multipart
+Pillow
+numpy
+opencv-python-headless    # if this errors, try opencv-python (see troubleshooting)
+easyocr
+ultralytics
+xgboost
+scikit-learn
+joblib
